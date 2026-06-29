@@ -1,0 +1,3 @@
+# src/main/java/org/baeldung/task Overview
+
+The `src/main/java/org/baeldung/task` folder contains scheduled task implementations for the project, specifically focused on automated maintenance operations. Currently, it houses the `TokensPurgeTask` class, which is responsible for periodically cleaning up expired or invalid tokens from the system—a common requirement in applications that use token-based authentication or authorization mechanisms. This folder serves as the designated location for background jobs and scheduled tasks that perform routine maintenance, data cleanup, or other time-based operations that need to run independently of user requests, helping to maintain system health and data hygiene without manual intervention.

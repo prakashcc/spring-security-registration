@@ -1,0 +1,5 @@
+# src/main/java/org/baeldung/security/google2fa
+
+## Overview
+
+This folder implements a custom two-factor authentication (2FA) system using Google Authenticator within a Spring Security application. The `CustomWebAuthenticationDetailsSource` creates custom authentication details objects that capture additional request information beyond the standard username and password, specifically the 2FA verification code. The `CustomWebAuthenticationDetails` extends Spring Security's `WebAuthenticationDetails` to store and provide access to the verification code submitted during login. The `CustomAuthenticationProvider` performs the actual authentication logic by validating both the user's primary credentials and their time-based one-time password (TOTP) against Google Authenticator, integrating 2FA verification seamlessly into the Spring Security authentication flow. Together, these components enable secure multi-factor authentication by intercepting the standard authentication process, extracting the 2FA code from the request, and validating it alongside traditional credentials before granting access.

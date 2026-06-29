@@ -1,0 +1,5 @@
+# src/main/java/org/baeldung/validation
+
+## Overview
+
+The `validation` folder contains a comprehensive user input validation framework for the application, providing both custom validation annotations and their corresponding validators to ensure data integrity during user registration and account management. It includes custom constraint annotations (`@ValidEmail`, `@ValidPassword`, and `@PasswordMatches`) along with their validator implementations (`EmailValidator`, `PasswordConstraintValidator`, and `PasswordMatchesValidator`) that enforce business rules for email format, password complexity, and password confirmation matching. The folder also contains `UserValidator` for orchestrating overall user object validation, and `EmailExistsException` as a domain-specific exception thrown when attempting to register with an already-existing email address. Together, these components form a reusable validation layer that enforces data quality and business constraints before persisting user information to the database.

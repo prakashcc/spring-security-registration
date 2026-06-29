@@ -1,0 +1,5 @@
+# src/test/resources
+
+## Purpose
+
+The `src/test/resources` folder contains configuration files and resources specifically used during test execution, following the standard Maven/Gradle project structure convention. This folder houses the `logback-test.xml` file, which configures logging behavior for the test suite, allowing developers to control log output levels, formats, and destinations during testing separately from production logging configuration. By isolating test resources in this directory, the project maintains a clean separation between test-time and runtime configurations, ensuring that test-specific settings like verbose debug logging or console-only output don't affect the production application while providing appropriate visibility into test execution and debugging information.
