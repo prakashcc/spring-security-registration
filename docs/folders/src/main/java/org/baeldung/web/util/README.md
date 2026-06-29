@@ -1,0 +1,3 @@
+# src/main/java/org/baeldung/web/util
+
+The `src/main/java/org/baeldung/web/util` folder contains utility classes that support web layer functionality within the project. Based on the presence of `GenericResponse.java`, this folder is responsible for providing reusable web-related helper components, such as standardized response objects that can be used across different controllers and endpoints to maintain consistency in API responses. These utility classes abstract common web patterns and data structures, reducing code duplication and promoting a uniform approach to handling web communication concerns like request/response formatting, error messaging, or data transfer objects used throughout the application's web tier.

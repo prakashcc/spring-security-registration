@@ -1,0 +1,3 @@
+# src/main/webapp/resources
+
+The `src/main/webapp/resources` folder serves as the static assets directory for the web application, containing client-side libraries and resources that support the application's user interface and functionality. This folder houses Bootstrap CSS (v2.3.2) for responsive layout and styling components, as well as pwstrength.js for client-side password strength validation and feedback. These resources provide essential frontend capabilities, including consistent visual design, responsive grid layouts, and enhanced user experience features like real-time password strength indicators, which are delivered to the browser as part of the web application's static content.
